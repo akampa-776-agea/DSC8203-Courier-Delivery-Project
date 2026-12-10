@@ -134,7 +134,7 @@ Ensure that Python is installed and available from the command line.
 Clone the project repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/akampa-776-agea/DSC8203-Courier-Delivery-Project
 ```
 
 Navigate into the project directory:
@@ -359,4 +359,4 @@ Access Number: B38634
 
 *This project was developed for academic purposes as part of the DSC8203 Data Science Lifecycle examination.*
 
-**Repository:** `<YOUR_GITHUB_REPOSITORY_URL>`
+**Repository:** `https://github.com/akampa-776-agea/DSC8203-Courier-Delivery-Project`
