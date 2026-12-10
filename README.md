@@ -152,6 +152,13 @@ Install the required Python packages:
 ```bash
 python -m pip install -r requirements.txt
 ```
+### Live Application
+
+The project application is deployed on Streamlit Community Cloud and can be accessed using the link below.
+
+**Live App:** https://dsc8203-courier-delivery-projectgit-v2k59tvujgfjxoch8ust9v.streamlit.app/
+
+**GitHub Repository:** https://github.com/akampa-776-agea/DSC8203-Courier-Delivery-Project
 
 ### 6.4 Obtain the original dataset
 
@@ -219,6 +226,7 @@ A classification threshold of 0.55 is applied to display either:
 The application also provides an operational recommendation panel to guide order verification, shipment monitoring and customer communication.
 
 These recommendations are illustrative decision-support suggestions and do not constitute confirmed delivery information.
+
 
 ### 7.2 Customer Sentiment Analysis
 
