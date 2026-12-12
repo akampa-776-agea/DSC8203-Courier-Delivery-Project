@@ -8,6 +8,24 @@ from pathlib import Path
 from nltk.corpus import stopwords
 from nltk.stem import RSLPStemmer
 
+import nltk
+import os
+
+# Set a writable directory for NLTK resources
+nltk_data_path = "/tmp/nltk_data"
+os.makedirs(nltk_data_path, exist_ok=True)
+
+nltk.data.path.append(nltk_data_path)
+
+# Download Portuguese stopwords if missing
+try:
+    nltk.data.find("corpora/stopwords")
+except LookupError:
+    nltk.download(
+        "stopwords",
+        download_dir=nltk_data_path,
+        quiet=True
+    )
 
 # 1. PAGE CONFIGURATION
 
@@ -269,6 +287,7 @@ with delivery_tab:
             )
 
 
+
 # 6. CUSTOMER SENTIMENT ANALYSIS
 
 with sentiment_tab:
@@ -282,7 +301,13 @@ with sentiment_tab:
 
     review_text = st.text_area(
         "Customer review",
-        placeholder="Digite aqui o comentário do cliente..."
+        placeholder="Enter your review in Portuguese..."
+    )
+
+    st.caption(
+        "ⓘ Language note: Please enter your review in Portuguese. "
+        "This model was trained on Brazilian e-commerce reviews "
+        "and does not currently support English or Ugandan local languages."
     )
 
     if st.button(
@@ -367,6 +392,7 @@ with sentiment_tab:
                 st.error(
                     f"Unable to analyse customer sentiment: {error}"
                 )
+
 
 
 # 7. FOOTER
